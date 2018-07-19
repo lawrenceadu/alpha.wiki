@@ -5,7 +5,7 @@ Welcome to the alpha wiki!
 For database configuration, you can choose to do that `app/lib/Database.php` or you can do the settings in your `app/config/config.ini`
 
 ## CSS and JS
-Run `npm install` in `public` to install all development dependencies. By default this framework doesn't use any css framework but has semantic UI and MaterializeCss as options you can choose. Of course, you could change it to suit your need. 
+Run `npm install` in `public` to install all development dependencies. By default this framework doesn't use any css framework but has semantic UI and MaterializeCss as options you can choose. Of course, you could change it to suit your need. Run `gulp` in `public/` directory to be able to make changes to `css` and `js` app files in `public/assets/src`.
 
 ## Controllers
 Controller naming follow an pattern, controller name like `events` with `Controller` appended to it giving `eventsController.php`. Controllers must be plural but of course, it's all dependent on you.
