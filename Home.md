@@ -15,3 +15,6 @@ Models and Controllers cannot have the same class name. Models are usually singu
 
 ## Views
 The base controller has an example of how views are rendered. If you are passing data to a JS file in the views, I'd suggest you create a `JS` directory in the controller view directory and put your JS file there. This applies to Partials as well, just to keep your code organization as clean as possible.
+
+## Starting the App
+Simply navigate to the root directory of the app and type `php -S localhost:your_preferred_port`. That's all
