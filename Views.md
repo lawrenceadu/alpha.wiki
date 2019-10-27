@@ -1,0 +1,2 @@
+## View Layer
+This is composed of "templates" that are responsible for providing appropriate representations of your application's resources. Alpha uses the [twig templating engine](https://twig.symfony.com/) as the **View layer**. The templating engine can be changed to whatever suits you, just make sure you modify the output from twig to your template in the `App\Lib\Base` view function.
